@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "Hash": "Coixrd2UBTQKgGkWB/A6ryzAZ7EplPIBs5DkOb6EFwg=",
+  "Source": "VKImageProj",
+  "BasePath": "_content/VKImageProj",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "VKImageProj\\wwwroot",
+      "Source": "VKImageProj",
+      "ContentRoot": "D:\\.NetApplicationFiles(Antra)\\VKImageProj\\wwwroot\\",
+      "BasePath": "_content/VKImageProj",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "D:\\.NetApplicationFiles(Antra)\\VKImageProj\\wwwroot\\Index.html",
+      "SourceId": "VKImageProj",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\.NetApplicationFiles(Antra)\\VKImageProj\\wwwroot\\",
+      "BasePath": "_content/VKImageProj",
+      "RelativePath": "Index.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Index.html"
+    }
+  ]
+}
