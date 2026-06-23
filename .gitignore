@@ -1,8 +1,14 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+
 # Build and Release Folders
 bin-debug/
 bin-release/
 [Oo]bj/
 [Bb]in/
+
 
 # Other files and folders
 .settings/
